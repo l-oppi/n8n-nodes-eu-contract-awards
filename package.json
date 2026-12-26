@@ -1,0 +1,62 @@
+{
+	"name": "n8n-nodes-eu-contract-awards",
+	"version": "0.1.0",
+	"description": "n8n node that finds which companies win EU public contracts, from TED award notices, with one item per winning company",
+	"license": "MIT",
+	"homepage": "https://github.com/l-oppi/n8n-nodes-eu-contract-awards",
+	"bugs": {
+		"url": "https://github.com/l-oppi/n8n-nodes-eu-contract-awards/issues"
+	},
+	"keywords": [
+		"n8n-community-node-package",
+		"n8n",
+		"apify",
+		"ted",
+		"tenders-electronic-daily",
+		"eu-tenders",
+		"contract-awards",
+		"public-procurement",
+		"lead-generation"
+	],
+	"author": {
+		"name": "l-oppi",
+		"email": "62155951+l-oppi@users.noreply.github.com",
+		"url": "https://github.com/l-oppi"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/l-oppi/n8n-nodes-eu-contract-awards.git"
+	},
+	"scripts": {
+		"build": "n8n-node build",
+		"build:watch": "tsc --watch",
+		"dev": "n8n-node dev",
+		"lint": "n8n-node lint",
+		"lint:fix": "n8n-node lint --fix",
+		"release": "n8n-node release",
+		"prepublishOnly": "n8n-node prerelease"
+	},
+	"files": [
+		"dist"
+	],
+	"n8n": {
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/ApifyApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/EuContractAwards/EuContractAwards.node.js"
+		]
+	},
+	"devDependencies": {
+		"@n8n/node-cli": "^1.7.4",
+		"eslint": "9.39.4",
+		"prettier": "3.8.3",
+		"release-it": "21.2.0",
+		"typescript": "5.9.3"
+	},
+	"peerDependencies": {
+		"n8n-workflow": "*"
+	}
+}

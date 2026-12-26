@@ -1,0 +1,28 @@
+{
+	"node": "n8n-nodes-eu-contract-awards.euContractAwards",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Data & Storage"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/l-oppi/n8n-nodes-eu-contract-awards?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/l-oppi/n8n-nodes-eu-contract-awards?tab=readme-ov-file"
+			}
+		]
+	},
+	"alias": [
+		"TED",
+		"Tenders Electronic Daily",
+		"EU tenders",
+		"procurement",
+		"contract winners",
+		"CPV",
+		"leads",
+		"Apify"
+	]
+}
