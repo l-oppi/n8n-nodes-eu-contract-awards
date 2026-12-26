@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-eu-contract-awards",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "n8n node that finds which companies win EU public contracts, from TED award notices, with one item per winning company",
 	"license": "MIT",
 	"homepage": "https://github.com/l-oppi/n8n-nodes-eu-contract-awards",
